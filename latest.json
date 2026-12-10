@@ -1,7 +1,7 @@
 {
   "version": "1.6.1",
   "url": "https://github.com/motosimx/releases/releases/download/v1.6.1/MotosimXSetup-1.6.1.exe",
-  "sha256": "把 Get-FileHash 印出的完整 64 字貼這裡",
+  "sha256": "cf5fd72d5cee016bbb445f9663c7a7277cad65f96c6e1bbbcb732cb272a66446",
   "notes": "介面調整與預設值優化。\n\nUI adjustments and default settings refinement.",
   "date": "2026-12-10"
 }
