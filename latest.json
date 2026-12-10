@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/motosimx/releases/releases/download/v1.6.0/MotosimXSetup-1.6.0.exe",
-  "sha256": "6cb33db6a491b07e1e627ae63b796892807147e43edfe5fcf271025f5649253d",
-  "notes": "新增 XRACE 遊戲、鵝頸套件 A/B 選擇、正操舵模式、0–10 調校刻度、軟體更新與版本回復功能；修正控制盒感應器接觸不良造成的卡頓。\n\nAdded XRACE game profile, gooseneck kit A/B selector, direct-steering mode, 0–10 tuning scale, in-app update and version rollback; fixed stutter caused by a loose control-box sensor cable.",
-  "date": "2026-12-09"
+  "version": "1.6.1",
+  "url": "https://github.com/motosimx/releases/releases/download/v1.6.1/MotosimXSetup-1.6.1.exe",
+  "sha256": "把 Get-FileHash 印出的完整 64 字貼這裡",
+  "notes": "介面調整與預設值優化。\n\nUI adjustments and default settings refinement.",
+  "date": "2026-12-10"
 }
