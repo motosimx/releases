@@ -1,7 +1,7 @@
 {
-"version": "1.7.0",
-"url": "https://github.com/motosimx/releases/releases/download/v1.7.0/MotosimXSetup-1.7.0.exe",
-"sha256": "0cc7d323597a3081a1b9bbf4e0ac60f17820d46557be4fcc8bf52e45a4a0aaa9",
-"notes": "功能更新與穩定性改善。\n\nFeature update and stability improvements.",
-"date": "2026-12-17"
+    "version":  "1.8.0",
+    "url":  "https://github.com/motosimx/releases/releases/download/v1.8.0/MotosimXSetup-1.8.0.exe",
+    "sha256":  "fa9bec22ae24933cbfea71526992a895058a0fcc0676ec0ce62e540181aa6596",
+    "notes":  "新增 XRACE 下載與自動更新。\n\nAdded XRACE download and automatic updates.",
+    "date":  "2026-12-19"
 }
